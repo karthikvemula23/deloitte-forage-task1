@@ -14,7 +14,7 @@ with open("./data-result.json","r", encoding="utf-8") as f:
 # convert json data from format 1 to the expected format
 def convertFromFormat1 (jsonObject):
 
-    # IMPLEMENT: Conversion From Type 1
+# IMPLEMENT: Conversion From Type 1
     locationParts = jsonObject["location"].split("/")
     #create a new dictionary for the unified format
     result= {
@@ -109,3 +109,4 @@ class TestSolution(unittest.TestCase):
 if __name__ == '__main__':
     # run the tests
     unittest.main()
+
