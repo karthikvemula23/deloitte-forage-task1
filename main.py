@@ -16,7 +16,7 @@ def convertFromFormat1 (jsonObject):
 
 # IMPLEMENT: Conversion From Type 1
     locationParts = jsonObject["location"].split("/")
-    #create a new dictionary for the unified format
+#create a new dictionary for the unified format
     result= {
         'deviceID': jsonObject['deviceID'],
         'deviceType': jsonObject['deviceType'],
